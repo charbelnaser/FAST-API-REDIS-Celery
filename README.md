@@ -78,3 +78,8 @@ pytest
 
 ## Contributing
 I welcome contributions to improve the documentation! You can contribute [here](https://github.com/jod35/fastapi-beyond-crud-docs).
+
+
+https://github.com/jod35/fastapi-beyond-CRUD?tab=readme-ov-file#project-setup
+
+https://www.youtube.com/watch?v=eAHAKowv6hk
